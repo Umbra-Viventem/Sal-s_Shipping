@@ -1,7 +1,8 @@
 #Modules
 import random
 #Variable definition
-weight = random.randint(0,30)
+weight = random.uniform(0.0,30.9)
+weight = round(weight, 2)
 cost_ground = 0
 cost_premium = 125.00
 cost_drone = 0
@@ -31,10 +32,10 @@ else:
 #Comparing costs
 if cost_ground < cost_drone and cost_ground < cost_premium:
   print(your_weight)
-  print("Ground Shipping is your cheapest option.")
+  print("Ground Shipping is your cheapest option, with a cost of $" + str(cost_ground))
 elif cost_drone < cost_premium:
   print(your_weight)
-  print("Drone Shipping is your cheapest option.")
+  print("Drone Shipping is your cheapest option, with a cost of $" + str(cost_drone))
 else:
   print(your_weight)
-  print("Ground Premium Shipping is your cheapest option.")
+  print("Ground Premium Shipping is your cheapest option, with a cost of $" + str(cost_premium))
